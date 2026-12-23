@@ -1,0 +1,2 @@
+eb697f98eda371d2a472b5e0d64f52f6aa60d425cfcba37b79494466839fbcc5  ota/InspectionSuite_V4.7.51_AppUpdate.zip
+43157e04edaab516f5937a486d43f3af10d63a37d7408906ebaf293a19fbf457  ota/stable.json

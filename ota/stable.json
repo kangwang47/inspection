@@ -1,0 +1,14 @@
+{
+  "payload": {
+    "schema": 1,
+    "application": "InspectionSuite",
+    "channel": "stable",
+    "version": "4.7.51",
+    "package_url": "https://github.com/kangwang47/inspection/releases/download/inspectionsuite-v4.7.51/InspectionSuite_V4.7.51_AppUpdate.zip",
+    "package_sha256": "eb697f98eda371d2a472b5e0d64f52f6aa60d425cfcba37b79494466839fbcc5",
+    "package_size": 6061615,
+    "requirements_sha256": "b5725ba49b892367ba1cc7348c380137079520643343675b98e12d919730351c",
+    "release_notes": "機差評価で、画像時刻順での照合、画像時刻と欠損位置を記録した旧CSVの生成、装置別のNGツール統計と絞り込みを追加しました。比較画面では装置2の反転前の順序を表示し、詳細表示で各装置の画像時刻を個別に切り替えられます。\n繰返し性評価ではすべての画像の倍率と原画像の中心座標を同期し、番号を変えても同じ位置を表示できます。"
+  },
+  "signature": "fVLu2VYL6tsVrJYYycXvi7aUlf38LkBh7dWGhUYxz75XfgDEPaChk0/CgIDq1uB9MKe5RYKOlugjPRAJRsLTCA=="
+}
