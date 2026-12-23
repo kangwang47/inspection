@@ -1,0 +1,12 @@
+# 必須
+PySide6-Essentials>=6.5,<7  # QtCore/QtGui/QtWidgets; 不装 WebEngine/Addons
+cryptography>=42.0        # Ed25519 verification for signed OTA releases
+
+# よく使う機能で必要（入っていなくても起動はでき、その機能を使うときに案内が出る）
+Pillow>=9.0          # 画像の読み書き、Excelレポートへの画像貼り付け
+numpy>=1.24          # 統計、差分計算、AI特徴の演算
+openpyxl>=3.1        # Excel画像レポート出力
+matplotlib>=3.7      # CSV工具性能分析のグラフ（backendは QtAgg を使う）
+python-pptx>=1.0     # VISION Studio PPTレポート
+
+# AI源码はSource ZIPに保管。Runtimeでは登録・依存導入しない。

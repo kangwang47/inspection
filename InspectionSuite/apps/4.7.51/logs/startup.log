@@ -1,0 +1,10 @@
+{"argv": ["/workspace/scratch/inspection-portable-build/InspectionSuite/apps/4.7.51/inspection_suite/main.py"], "event": "process_entry", "pid": 8314, "platform": "Linux-6.18.64-x86_64-with-glibc2.41", "python": "3.12.14", "source": "application", "timestamp": "2026-12-23T10:22:21.415+09:00", "version": "4.7.51"}
+{"event": "qt_import_started", "pid": 8314, "source": "application", "timestamp": "2026-12-23T10:22:21.415+09:00"}
+{"elapsed_seconds": 0.262, "event": "qt_import_completed", "pid": 8314, "source": "application", "timestamp": "2026-12-23T10:22:21.675+09:00"}
+{"event": "qapplication_creation_started", "pid": 8314, "source": "application", "timestamp": "2026-12-23T10:22:21.676+09:00"}
+{"event": "qapplication_ready", "pid": 8314, "qt_version": "6.12.1", "source": "application", "timestamp": "2026-12-23T10:22:21.685+09:00"}
+{"event": "startup_services_ready", "pid": 8314, "source": "application", "timestamp": "2026-12-23T10:22:21.698+09:00"}
+{"event": "main_window_constructed", "pid": 8314, "size": "1400x950", "source": "application", "timestamp": "2026-12-23T10:22:22.014+09:00", "title": "InspectionSuite  v4.7.51"}
+{"event": "main_window_shown", "pid": 8314, "source": "application", "timestamp": "2026-12-23T10:22:22.035+09:00", "visible": true}
+{"event": "event_loop_entering", "pid": 8314, "source": "application", "timestamp": "2026-12-23T10:22:22.035+09:00"}
+{"event": "startup_health_passed", "pid": 8314, "source": "application", "timestamp": "2026-12-23T10:22:22.045+09:00", "uptime_seconds": 0.632, "visible": true}
