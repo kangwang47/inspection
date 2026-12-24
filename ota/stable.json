@@ -1,0 +1,14 @@
+{
+  "payload": {
+    "schema": 1,
+    "application": "InspectionSuite",
+    "channel": "stable",
+    "version": "4.7.52",
+    "package_url": "https://github.com/kangwang47/inspection/releases/download/inspectionsuite-v4.7.52/InspectionSuite_V4.7.52_AppUpdate.zip",
+    "package_sha256": "b8a4ccc06ca9112a92795a13d5bdb7c6b70c278fd3c8fa6cd42d70c58cc75d5e",
+    "package_size": 6063971,
+    "requirements_sha256": "b5725ba49b892367ba1cc7348c380137079520643343675b98e12d919730351c",
+    "release_notes": "CSV編集に、編集後の行番号表示、空白行の挿入、5分以上の時刻間隔を赤の濃さで表示する機能を追加しました。\n検査CSV整形の画面にCSV分割を追加し、左右に並べました。\n機差評価の人判定を「一致・GRAY解除」（1キー）と「GRAY」（3キー）に整理しました。機器の元の判定を保持したまま、確認済みの行を一致として集計できます。"
+  },
+  "signature": "/0nopGazGsEFKDCZN1JbucF26Gki3kpLavc2Ju5BvWPBcZyNyH5fq33mQlKnhXgjU89GmVRdONITjOpl9pmmCA=="
+}

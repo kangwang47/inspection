@@ -1,0 +1,18 @@
+name: Stage signed v4.7.52 release assets
+on:
+  push:
+    branches: [ota-upload-v4.7.52]
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Check and upload files to the draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum --check ota/SHA256SUMS.txt
+          test "$(gh release view inspectionsuite-v4.7.52 --json isDraft --jq .isDraft)" = true
+          gh release upload inspectionsuite-v4.7.52 ota/InspectionSuite_V4.7.52_AppUpdate.zip ota/stable.json
